@@ -1,0 +1,78 @@
+.cm-field-camera,
+.cm-field-camera-empty {
+  width: 100%;
+  min-width: 0;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #173529;
+  color: #f3f7ee;
+}
+
+.cm-field-camera video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+  background: #0f1d17;
+}
+
+.cm-field-camera video[hidden] {
+  display: none;
+}
+
+.cm-field-camera-status,
+.cm-field-camera-empty {
+  padding: 14px 16px;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.cm-field-camera-status {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.cm-field-camera-status button {
+  min-height: 38px;
+  padding: 6px 16px;
+  border: 1px solid #a5c799;
+  border-radius: 8px;
+  color: #eaf5e0;
+  background: rgba(255, 255, 255, 0.06);
+  font-weight: 600;
+}
+
+.cm-field-camera-status button:hover {
+  background: rgba(255, 255, 255, 0.14);
+}
+
+.cm-field-camera-empty {
+  background: #f0f5ea;
+  border: 1px dashed #c8d7bf;
+  color: #2f4f38;
+}
+
+.cm-field-camera-empty p {
+  margin: 5px 0 0;
+  color: #4f6653;
+}
+
+.fm-camera-select {
+  display: grid;
+  gap: .35rem;
+  margin: .75rem 0;
+  font-size: .9rem;
+}
+.fm-camera-select select {
+  max-width: 100%;
+  min-height: 42px;
+  padding: .4rem .6rem;
+  border: 1px solid #bacbbf;
+  border-radius: 8px;
+  background: white;
+  color: #203b2a;
+  font: inherit;
+}

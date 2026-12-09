@@ -1,0 +1,161 @@
+{
+  "engine": "HarnessRuntime",
+  "files": {
+    "adapters/demo-sources.js": {
+      "source": "phase2-fusion-main/backend/src/adapters/demo-sources.js",
+      "sha256": "22dc038efca0ea957850dbe4d2863aec3bffa990fda05b27c3c7cd35af734e03"
+    },
+    "angle-policy.js": {
+      "source": "phase2-fusion-main/backend/src/angle-policy.js",
+      "sha256": "d73318a9c8bd0beb6cab7eac8ad5b676dc4ffe4be088d5b0998130f1adb8f523"
+    },
+    "brief-items.js": {
+      "source": "phase2-fusion-main/backend/src/brief-items.js",
+      "sha256": "6879a0a6cf60f7fb4aeeec8c93a529ec1a5f660a60f7d0cf95319ad792bc8552"
+    },
+    "capabilities/rules.js": {
+      "source": "phase2-fusion-main/backend/src/capabilities/rules.js",
+      "sha256": "6a9acd60965ce1d7054ee000d98705ce4b8c3ff88160c54955ae1aa352bbb722"
+    },
+    "contracts.js": {
+      "source": "phase2-fusion-main/backend/src/contracts.js",
+      "sha256": "74767915544c5e7fa38bda57d7ff607f8f08d83fe43572dbc3d979238844c2c1"
+    },
+    "crop-brief.js": {
+      "source": "phase2-fusion-main/backend/src/crop-brief.js",
+      "sha256": "f076fefbf5b295bda8b7e7d1aeb41daaaf0e2d806d062907f73d096e6b552eee"
+    },
+    "crop-memory-store.js": {
+      "source": "phase2-fusion-main/backend/src/crop-memory-store.js",
+      "sha256": "7ffccdff740a73231465456db7108d313bff305bebb262d30362d53286ec9777"
+    },
+    "crop-model.js": {
+      "source": "phase2-fusion-main/backend/src/crop-model.js",
+      "sha256": "7d24933bb18d89c8587a4995b15ea26055552d17a2c9e343b9d57811750ce6b6"
+    },
+    "crop-profile.js": {
+      "source": "phase2-fusion-main/backend/src/crop-profile.js",
+      "sha256": "73f63e0de6088a04fd8f6a0f2a4646b05c3033bcc09b5d33845c2ee067b522d7"
+    },
+    "crop-service.js": {
+      "source": "phase2-fusion-main/backend/src/crop-service.js",
+      "sha256": "30b4c5c216ed6216f8bb8aed4ec3921f317d05d88724e45279b8de8d84e17fc8"
+    },
+    "crop-tasks.js": {
+      "source": "phase2-fusion-main/backend/src/crop-tasks.js",
+      "sha256": "99d3d55df1b57753a95b252ebf2d4fdad01649ef99eea1a58c245952fd9170fa"
+    },
+    "crop-worker.js": {
+      "source": "phase2-fusion-main/backend/src/crop-worker.js",
+      "sha256": "333ec608d954e4f3293644c3f12115041600fe1a629ac282b7a1a337f0b99300"
+    },
+    "errors.js": {
+      "source": "phase2-fusion-main/backend/src/errors.js",
+      "sha256": "35f82cf069f00c3e953a5a6d46e9fe4af86633235d2db9e3ff0f35f7cf80144a"
+    },
+    "field-assistant.js": {
+      "source": "phase2-fusion-main/backend/src/field-assistant.js",
+      "sha256": "d72654480792ff92435b696106505d4ab944962bd95a6d9553672ace3ec13f25"
+    },
+    "field-cameras.js": {
+      "source": "phase2-fusion-main/backend/src/field-cameras.js",
+      "sha256": "1ddd9c68f867fcb94d0ddbba3234e91e5d9935e8f8db3d5393e71f67ef99f7c8"
+    },
+    "field-care-evidence.js": {
+      "source": "phase2-fusion-main/backend/src/field-care-evidence.js",
+      "sha256": "111246c32445b07531fa5482cd9b6a147e2e9d82ad75f56073235cc2279d9bf3"
+    },
+    "field-farms.js": {
+      "source": "phase2-fusion-main/backend/src/field-farms.js",
+      "sha256": "736e0884005a9efaa3c5ac5245a36c8e0dd3cc895087981490934938c1d7177a"
+    },
+    "field-monitor.js": {
+      "source": "phase2-fusion-main/backend/src/field-monitor.js",
+      "sha256": "425fcbe5fedde5fa7e4082cea1957b62d3702ef7ef6f2b2a2df6b31747ba185d"
+    },
+    "field-notifications.js": {
+      "source": "phase2-fusion-main/backend/src/field-notifications.js",
+      "sha256": "f33c891195f550cded7c1d454bce6f4c31b3230e5ebc56232d62b8606fa4e188"
+    },
+    "field-pest.js": {
+      "source": "phase2-fusion-main/backend/src/field-pest.js",
+      "sha256": "5a1396a4ae9094b83bf82e1484e11dae7b0f7e8af69f1eecca6d77cc710f77de"
+    },
+    "field-readings.js": {
+      "source": "phase2-fusion-main/backend/src/field-readings.js",
+      "sha256": "e735530b168690acd3ad72e24d7feffe9b44ef9dc787273fc4f9bb7d096c5f05"
+    },
+    "field-retirement.js": {
+      "source": "phase2-fusion-main/backend/src/field-retirement.js",
+      "sha256": "cea0487f33d097bff6fffbc9ccae85256a2dfc5259cca976aeebaf88ce80288c"
+    },
+    "field-sensors.js": {
+      "source": "phase2-fusion-main/backend/src/field-sensors.js",
+      "sha256": "78b56a30153f8ac122a6a1c394e14ead9f68a53bd16d2e8af917dae2af9d12de"
+    },
+    "field-tasks.js": {
+      "source": "phase2-fusion-main/backend/src/field-tasks.js",
+      "sha256": "2459467a73f0f7613b8a33ffc9d8212923a946797e1729482ec3a4e20935a776"
+    },
+    "field-validation.js": {
+      "source": "phase2-fusion-main/backend/src/field-validation.js",
+      "sha256": "76876390ee52a2a34c1a043f9969b607f64741656714dffa16906d6f85f08e9c"
+    },
+    "field-views.js": {
+      "source": "phase2-fusion-main/backend/src/field-views.js",
+      "sha256": "55f33f57668e3e98226a2252cbf5e731735738cd0e27b88375d1d4e8c07045a4"
+    },
+    "industry-inventory.js": {
+      "source": "phase2-fusion-main/backend/src/industry-inventory.js",
+      "sha256": "0da13bb0a0f75a698f497329d8a0c3a3ae9c31e4b003b1162be3c635a761feb0"
+    },
+    "industry-policy.js": {
+      "source": "phase2-fusion-main/backend/src/industry-policy.js",
+      "sha256": "006e9444976a0474870f7c5ca8534a0ef483588bb55f8e03c4c7f009b2a0bf56"
+    },
+    "market-policy.js": {
+      "source": "phase2-fusion-main/backend/src/market-policy.js",
+      "sha256": "2a13ee0b6c2fd4399f2541e2422e220460988c87a684351c7da9bf26aa8ccdb0"
+    },
+    "pest-policy.js": {
+      "source": "phase2-fusion-main/backend/src/pest-policy.js",
+      "sha256": "2a4df9c030b00917bcce6dede1845f0e70cdfb9118af8b2a39a0306ff7a84bc8"
+    },
+    "review-lifecycle.js": {
+      "source": "phase2-fusion-main/backend/src/review-lifecycle.js",
+      "sha256": "65e84c48ac5d9565e5a91b7fb207e49fa79908cbbfd99e94544941052cecb7b2"
+    },
+    "runtime.js": {
+      "source": "phase2-fusion-main/backend/src/runtime.js",
+      "sha256": "db23a71d185631e3d0c360a80325442a5c079338aece7649083913e7d7ea78ef"
+    },
+    "schema.js": {
+      "source": "phase2-fusion-main/backend/src/schema.js",
+      "sha256": "10e76f97139eebf8c7bbb529b00483f9c8dbc36c4dfe520d08db1ac45677fb8d"
+    },
+    "strategy-claims.js": {
+      "source": "phase2-fusion-main/backend/src/strategy-claims.js",
+      "sha256": "4d6d5a26ca21fe4ba4993e8aa41e0ca3ad077a0ca69b1a4d68195208c60a2f67"
+    },
+    "strategy-routing.js": {
+      "source": "phase2-fusion-main/backend/src/strategy-routing.js",
+      "sha256": "59b162257d329d98976e0ace7a9ef4c13d060c385fd2ed4e914e703205dc96f5"
+    },
+    "tapping-claims.js": {
+      "source": "phase2-fusion-main/backend/src/tapping-claims.js",
+      "sha256": "5525d5dfee0e5a1d3f8b8942460387ef1719d8b7a22c32df23cf87814cf045c9"
+    },
+    "util.js": {
+      "source": "phase2-fusion-main/backend/src/util.js",
+      "sha256": "f892127bcc5c19cbf6c250590126a96a32e23889b82f0a7a39f6e7ecf40c31bb"
+    },
+    "validation.js": {
+      "source": "phase2-fusion-main/backend/src/validation.js",
+      "sha256": "3217d9316dc18938a39a55a08fc25d5183fb35a9343deac1526f8ed8eb06aa13"
+    },
+    "weather-policy.js": {
+      "source": "phase2-fusion-main/backend/src/weather-policy.js",
+      "sha256": "86c0e514f0d327b387c99e52b05c6f0cd3431f56aae5f56b953dc586d6465f10"
+    }
+  }
+}

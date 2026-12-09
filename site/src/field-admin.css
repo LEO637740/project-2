@@ -1,0 +1,77 @@
+.fm-admin {
+  border: 0;
+  margin: 0;
+  min-inline-size: 0;
+  padding: 0;
+}
+
+.fm-config-group {
+  border-top: 1px solid #c8d9c2;
+  min-width: 0;
+}
+
+.fm-config-group summary {
+  color: #284c35;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 650;
+  overflow-wrap: anywhere;
+  padding: 12px 0;
+}
+
+.fm-config-group summary svg {
+  margin-inline: 3px;
+  vertical-align: -2px;
+}
+
+.fm-config-group[open] > .fm-form-grid {
+  margin: 0 0 10px;
+}
+
+.fm-admin-plot-sub span {
+  overflow-wrap: anywhere;
+}
+
+.fm-camera-register {
+  list-style: none;
+  margin: 0 0 14px;
+  padding: 0;
+}
+
+.fm-camera-row {
+  display: grid;
+  gap: 4px;
+  padding: 10px 0;
+  border-bottom: 1px solid #c8d9c2;
+  overflow-wrap: anywhere;
+}
+
+.fm-camera-row > span {
+  font-size: 13px;
+  color: #475f4c;
+}
+
+.fm-sensor-metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(8em, 1fr));
+  gap: 2px 10px;
+  min-width: 0;
+}
+
+.fm-sensor-summary {
+  display: block;
+  margin-bottom: 3px;
+}
+
+.fm-form-grid .fm-sensor-metrics label {
+  display: flex;
+  align-items: center;
+  min-height: 32px;
+}
+
+.fm-form-grid .fm-sensor-metrics input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  min-height: 0;
+  padding: 0;
+}

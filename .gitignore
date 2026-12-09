@@ -1,0 +1,15 @@
+node_modules/
+dist/
+web-build/
+.sites-runtime/
+.openai/
+.data/
+*.tsbuildinfo
+*.sqlite
+*.sqlite-*
+field-access.json
+.env
+.env.*
+.DS_Store
+__pycache__/
+*.pyc

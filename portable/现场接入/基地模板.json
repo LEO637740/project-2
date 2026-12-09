@@ -1,0 +1,20 @@
+{
+  "id": "farm-01",
+  "name": "",
+  "crop": "coffee",
+  "location": "",
+  "area": null,
+  "elevation": null,
+  "plots": [
+    {
+      "id": "A",
+      "name": "",
+      "location": "",
+      "area": null,
+      "elevation": null,
+      "plantCount": null,
+      "plantUnit": null,
+      "soilNote": null
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+<web-view wx:if="{{src}}" src="{{src}}" bind:error="onFieldError"></web-view>
+<view wx:else>{{message}}</view>

@@ -1,0 +1,9 @@
+{
+  "farmId": "farm-01",
+  "plotId": "A",
+  "source": "",
+  "sampledAt": "",
+  "metrics": {
+    "moisture": null
+  }
+}
